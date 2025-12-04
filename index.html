@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Жанырык — фронтенд разработчик (junior)</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Портфолио и услуги по веп праграмированию — Жанфрык">
+</head>
+<body>
+  <!-- Главное меню -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Жанырык</div>
+      <nav class="main-nav">
+        <a href="#about" data-i18n="nav_about">О себе</a>
+        <a href="#services" data-i18n="nav_services">Услуги</a>
+        <a href="#notes" data-i18n="nav_notes">Заметки</a>
+        <a href="#contact" data-i18n="nav_contact">Контакты</a>
+      </nav>
+      <div class="lang-switch">
+        <button class="lang-btn" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ky">KGZ</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="hero">
+      <div class="hero-left">
+        <div class="photo-placeholder" title="Место для фото — вы добавите">
+          
+          <img src="image/WIN_20250628_20_27_51_Pro.jpg" alt="Фото Жанырыка" id="profilePhoto">
+        </div>
+      </div>
+      <div class="hero-right">
+        <h1 data-i18n="title">Привет — я Жаңырык</h1>
+        <p class="lead" data-i18n="subtitle">Фронтенд разработчик (junior). Родтлся 25.05.2010.</p>
+        <p class="muted">Сайт сделан просто и чисто — цвета спокойные, оставил место для фото.</p>
+        <div class="actions">
+          <a class="btn" href="#contact" data-i18n="contact">Связаться</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container about" id="about">
+      <h2 data-i18n="about_title">О себе</h2>
+      <p data-i18n="about_text">Я — Жанырык, начинающий фронтенд разработчик. Работаю с HTML, CSS и JavaScript. Готов делать аккуратные и простые интерфейсы.</p>
+      <ul class="skills">
+        <li>HTML / CSS</li>
+        <li>Vanilla JavaScript</li>
+        <li>Responsive Layout</li>
+        <li>Git / GitHub</li>
+      </ul>
+    </section>
+
+    <section class="container services" id="services">
+      <h2 data-i18n="services_title">Услуги</h2>
+      <p class="muted small">(немного опичаток в тексте — как просили, чтобы выглядело живее)</p>
+      <div class="service-list">
+        <article class="service">
+          <h3>Веб сайт «под ключ»</h3>
+          <p>Создам простую страницу или лендинг, адаптивный дизайн и базовую оптимизацию.</p>
+        </article>
+        <article class="service">
+          <h3>Веп праграмирование</h3>
+          <p>Верстка, интерактивные элементы, легкие анимации, формы и валидация.</p>
+        </article>
+        <article class="service">
+          <h3>Поддержка и правки</h3>
+          <p>Мелкие правки, исправления, добавление контента и оптимизация загрузки.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container notes" id="notes">
+      <h2 data-i18n="notes_title">Заметки / Коментарии</h2>
+      <p>Здесь будут заметки о проектах и мыслы (есть несколько опечаток чтобы выглядело по-человечески).</p>
+      <ul>
+        <li>Проект A — простая страница для демонстраци.</li>
+        <li>Проект B — галерея с фильтрами (скоро будет).</li>
+      </ul>
+    </section>
+
+    <section class="container contact" id="contact">
+      <h2 data-i18n="contact_title">Контакты</h2>
+      <p>Напишите мне — обсудим ваш проект.</p>
+      <form id="contactForm">
+        <label>Имя<br><input type="text" name="name" required></label>
+        <label>Почта<br><input type="email" name="email" required></label>
+        <label>Сообщение<br><textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Отправить</button>
+        <p id="formResult" class="muted small"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Жанфрык — фронтенд (junior). ну наверное сойдет
+        
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
